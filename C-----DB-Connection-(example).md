@@ -91,6 +91,7 @@ int main(void)
 }
 
 
+
 CREATE TABLE address (
   name varchar(25) default NULL,
   tel varchar(25) default NULL

@@ -69,6 +69,18 @@ int main(void)
     query_stat = mysql_query(connection, query);
     //
 
+    //delete
+    printf("Namedel :");
+    fgets(name, 12, stdin);
+    CHOP(name);
+
+    sprintf(query, "delete from address where name="
+        "('%s')",
+        name);
+
+    query_stat = mysql_query(connection, query);
+    //
+
     if (query_stat != 0)
     {
         fprintf(stderr, "Mysql query error : %s", mysql_error(&conn));
